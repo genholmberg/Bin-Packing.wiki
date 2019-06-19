@@ -7,8 +7,8 @@ The next important operator is the mutation operator. The mutation operator take
 The fitness function used is described in Figure 2. The fitness function is calculated by the measures the chromosomes’ effectivity of how well the bins are packed. The fitness number is a floating point value that will never be more than 1. The highest number the fitness can be is 1, which means that all the bins in the set are perfectly packed. The parameter k is used to punish bins that are not completely full. If a bin is full, the k will have no effect on the fitness value. When a bin is not completely full, the k will exaggerate that difference. Work from Falkenauer and Delchambre (1992), said that a larger k value seems to cause more problems like premature convergence because the algorithm favored the well packed bins too much and it was too hard for the program to escape that local maxima.
 
 The encoding of candidate solutions is a list of bins with the items’ weight inside each bin. An example is below:
+
 Capacity = 10
 A = {(10),(8, 1),(5),(6, 3)}
-Figure 3: An example of how the candidate solution is encoded.
 
 When an offspring chromosome is created from mutation, the offspring will have to go through a check before being placed in the population. The offspring’s fitness needs to get greater than the population’s mean fitness. After the new offspring has been added to the population, the chromosome with the worst fitness in then removed. This is to ensure the overall population is moving in the correct path forward in finding an optimal solution.
