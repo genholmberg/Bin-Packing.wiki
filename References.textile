@@ -1,0 +1,9 @@
+Coffman, Jr E.G., M. R. EArey, and D. S. Johnson. 1996. "Approximation algorithms for bin packing: A survey." Approximation Algorithms for NP-Hard Problems.
+
+Falkenauer, E., & Delchambre, A. (1992, May). A genetic algorithm for bin packing and line balancing. In Robotics and Automation, 1992. Proceedings., 1992 IEEE International Conference on (pp. 1186-1192). IEEE.
+
+Garey, Michael R., and David S. Johnson. 1979. Computers and Intractability: A Guide to the Theory of NP-completeness. New York: W.H. Freeman
+
+Julstrom, Bryant. (2018). “Evolutionary Computation.” Lecture Notes.
+
+Ong, Hoon Liong., Michael J. Magazine, and T. S. Wee. 1984. "Probabilistic analysis of bin packing heuristics." Operations Research 32, no. 5
